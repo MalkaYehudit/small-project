@@ -1,0 +1,52 @@
+﻿@model List<CallProject.Models.RestaurantWithTotalCall>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>רשימת מסעדות ושיחות</title>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+    <h1>רשימת מסעדות וסך זמן השיחות</h1>
+
+    <ul>
+        @foreach (var r in Model)
+        {
+            <li>
+                <span class="restaurant" data-phone="@r.PhoneNumber">
+                    @r.IdName - סך זמן שיחות: @r.TotalCallTime שניות
+                </span>
+                <ul class="calls" style="display:none;"></ul>
+            </li>
+        }
+    </ul>
+
+    <script>
+        $(document).ready(function () {
+            $(".restaurant").click(function () {
+                var li = $(this).parent();
+                var ul = li.find(".calls");
+                var phone = $(this).data("phone");
+
+                if (ul.is(":visible")) {
+                    ul.slideUp();
+                    return;
+                }
+
+                $.ajax({
+                    url: '/Call/GetRestaurantCalls',
+                    data: { phoneNumber: phone },
+                    success: function (data) {
+                        ul.empty();
+                        data.forEach(function (c) {
+                            ul.append("<li>זמן שיחה: " + c.callTime + " שניות</li>");
+                        });
+                        ul.slideDown();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\User Files\\Downloads\\CallProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\controllers\\callcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\controllers\\callcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\repositories\\jsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\repositories\\jsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\services\\callservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\services\\callservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\views\\call\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\views\\call\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\repositories\\ijsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\repositories\\ijsonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\models\\restaurantwithtotalcall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\models\\restaurantwithtotalcall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\models\\call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\models\\call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\data\\calls.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\data\\calls.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|d:\\user files\\downloads\\callproject\\callproject\\data\\customer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7615CDB-91C3-4446-BE82-4998CBCF261E}|CallProject\\CallProject.csproj|solutionrelative:callproject\\data\\customer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Program.cs",
+              "RelativeDocumentMoniker": "CallProject\\Program.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Program.cs",
+              "RelativeToolTip": "CallProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:19:48.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Views\\Call\\Index.cshtml",
+              "RelativeDocumentMoniker": "CallProject\\Views\\Call\\Index.cshtml",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Views\\Call\\Index.cshtml",
+              "RelativeToolTip": "CallProject\\Views\\Call\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T21:18:22.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CallController.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Controllers\\CallController.cs",
+              "RelativeDocumentMoniker": "CallProject\\Controllers\\CallController.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Controllers\\CallController.cs",
+              "RelativeToolTip": "CallProject\\Controllers\\CallController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:16:10.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CallService.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Services\\CallService.cs",
+              "RelativeDocumentMoniker": "CallProject\\Services\\CallService.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Services\\CallService.cs",
+              "RelativeToolTip": "CallProject\\Services\\CallService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:14:49.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JsonRepository.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Repositories\\JsonRepository.cs",
+              "RelativeDocumentMoniker": "CallProject\\Repositories\\JsonRepository.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Repositories\\JsonRepository.cs",
+              "RelativeToolTip": "CallProject\\Repositories\\JsonRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:11:57.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IJsonRepository.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Repositories\\IJsonRepository.cs",
+              "RelativeDocumentMoniker": "CallProject\\Repositories\\IJsonRepository.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Repositories\\IJsonRepository.cs",
+              "RelativeToolTip": "CallProject\\Repositories\\IJsonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:11:31.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestaurantWithTotalCall.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\RestaurantWithTotalCall.cs",
+              "RelativeDocumentMoniker": "CallProject\\Models\\RestaurantWithTotalCall.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\RestaurantWithTotalCall.cs",
+              "RelativeToolTip": "CallProject\\Models\\RestaurantWithTotalCall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:11:08.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Call.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\Call.cs",
+              "RelativeDocumentMoniker": "CallProject\\Models\\Call.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\Call.cs",
+              "RelativeToolTip": "CallProject\\Models\\Call.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:10:43.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "CallProject\\Models\\Restaurant.cs",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Models\\Restaurant.cs",
+              "RelativeToolTip": "CallProject\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:10:24.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "calls.json",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Data\\calls.json",
+              "RelativeDocumentMoniker": "CallProject\\Data\\calls.json",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Data\\calls.json",
+              "RelativeToolTip": "CallProject\\Data\\calls.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-17T21:09:55.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "customer.json",
+              "DocumentMoniker": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Data\\customer.json",
+              "RelativeDocumentMoniker": "CallProject\\Data\\customer.json",
+              "ToolTip": "D:\\User Files\\Downloads\\CallProject\\CallProject\\Data\\customer.json",
+              "RelativeToolTip": "CallProject\\Data\\customer.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-17T21:09:35.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

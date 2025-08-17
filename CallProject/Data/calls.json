@@ -1,0 +1,22 @@
+[
+    {
+        "PhoneNumber": "0501234567",
+        "CallTime": 120
+    },
+    {
+        "PhoneNumber": "0501234567",
+        "CallTime": 300
+    },
+    {
+        "PhoneNumber": "0502345678",
+        "CallTime": 180
+    },
+    {
+        "PhoneNumber": "0502345678",
+        "CallTime": 60
+    },
+    {
+        "PhoneNumber": "0503456789",
+        "CallTime": 240
+    }
+]
